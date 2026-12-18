@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects | Hemasri V</title>
+<meta name="description" content="Three projects by Hemasri V: a Java fitness tracker, a library book usage analysis and a digital contact directory, with links to GitHub.">
+<meta name="author" content="Hemasri V">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0b5563">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Projects | Hemasri V">
+<meta property="og:description" content="Three projects by Hemasri V: a Java fitness tracker, a library book usage analysis and a digital contact directory, with links to GitHub.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b5563'/%3E%3Ctext x='16' y='22' font-size='18' text-anchor='middle' fill='white' font-family='Georgia'%3EH%3C/text%3E%3C/svg%3E">
+<style>
+:root{--bg:#f4f7f9;--ink:#10222b;--muted:#44565f;--primary:#0b5563;--primary-d:#083c47;--line:#c5d2d9;--panel:#fff;--err:#a4161a;--hi:#ffd166}
+*,*::before,*::after{box-sizing:border-box}
+html{font-size:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.6;min-height:100vh;display:flex;flex-direction:column}
+main{flex:1;padding:2.5rem 0 4rem}
+main:focus{outline:none}
+.wrap{width:min(100% - 2rem,64rem);margin-inline:auto}
+.narrow{width:min(100% - 2rem,40rem)}
+.prose{width:min(100% - 2rem,42rem)}
+h1,h2,h3{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;line-height:1.2;margin:0 0 .75rem}
+h1{font-size:clamp(2.25rem,6vw,3.75rem)}
+h2{font-size:clamp(1.5rem,3vw,2rem);margin-top:2rem}
+h3{font-size:1.35rem}
+p{margin:0 0 1rem;max-width:68ch}
+a{color:var(--primary);text-underline-offset:.2em}
+a:hover{color:var(--primary-d)}
+:focus-visible{outline:3px solid var(--primary);outline-offset:3px;border-radius:2px}
+.skip-link{position:absolute;left:1rem;top:-4rem;background:var(--hi);color:var(--ink);padding:.6rem 1rem;font-weight:700;z-index:10}
+.skip-link:focus{top:1rem}
+.site-header{background:var(--panel);border-bottom:3px solid var(--primary)}
+.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.5rem 2rem;padding:.9rem 0}
+.brand{font-family:Georgia,serif;font-size:1.4rem;font-weight:700;color:var(--ink);text-decoration:none}
+nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.25rem 1.25rem}
+nav a{display:inline-block;padding:.4rem 0;color:var(--ink);text-decoration:none;border-bottom:3px solid transparent;font-weight:600}
+nav a:hover{border-bottom-color:var(--line)}
+nav a[aria-current="page"]{border-bottom-color:var(--primary)}
+.hero{padding:3rem 0 2rem}
+.lede-kicker{font-weight:600;color:var(--primary);margin-bottom:.5rem}
+.lede{font-size:1.25rem;color:var(--muted)}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
+.btn{display:inline-block;background:var(--primary);color:#fff;border:2px solid var(--primary);padding:.7rem 1.25rem;font:inherit;font-weight:700;text-decoration:none;border-radius:4px;cursor:pointer}
+.btn:hover{background:var(--primary-d);border-color:var(--primary-d);color:#fff}
+.btn-alt{background:transparent;color:var(--primary)}
+.btn-alt:hover{background:var(--primary);color:#fff}
+.grid{display:grid;gap:1.5rem;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr))}
+.project{background:var(--panel);border:1px solid var(--line);border-left:6px solid var(--primary);padding:1.25rem 1.5rem;display:flex;flex-direction:column}
+.project p:last-child{margin:auto 0 0;padding-top:.5rem}
+.tags{list-style:none;margin:0 0 1rem;padding:0;display:flex;flex-wrap:wrap;gap:.4rem}
+.tags li{border:1px solid var(--line);padding:.1rem .6rem;font-size:.9rem;color:var(--muted)}
+.prose ul{padding-left:1.25rem}
+fieldset{border:0;margin:0;padding:0}
+legend{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.field{margin-bottom:1.25rem}
+label{display:block;font-weight:700;margin-bottom:.35rem}
+.req{font-weight:400;color:var(--muted)}
+input,select,textarea{width:100%;font:inherit;color:var(--ink);background:var(--panel);border:2px solid #5c717b;border-radius:4px;padding:.65rem .75rem}
+input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--primary);outline-offset:2px}
+input[aria-invalid="true"],textarea[aria-invalid="true"]{border-color:var(--err)}
+.hint{color:var(--muted);font-size:.9rem;margin:.3rem 0 0}
+.error{color:var(--err);font-weight:600;margin:.3rem 0 0}
+#form-status:empty{display:none}
+#form-status{border:2px solid var(--primary);background:var(--panel);padding:1rem;margin-bottom:1.5rem}
+#form-status.is-error{border-color:var(--err)}
+#form-status:focus{outline:3px solid var(--primary);outline-offset:3px}
+.site-footer{background:var(--ink);color:#e6eef1;padding:1.5rem 0}
+.site-footer a{color:#fff}
+.site-footer :focus-visible{outline-color:var(--hi)}
+.site-footer nav a{color:#fff;border-bottom:0;text-decoration:underline;font-weight:400}
+.site-footer p{margin:1rem 0 0}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+
+</style>
+
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+<div class="wrap bar">
+<a class="brand" href="index.html">Hemasri V</a>
+<nav aria-label="Main navigation"><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="projects.html" aria-current="page">Projects</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+</div>
+</header>
+<main id="main" tabindex="-1">
+<div class="wrap">
+<h1 id="page-title">Projects</h1>
+<p class="lede">Each project links to its source code on GitHub.</p>
+<div class="grid"><article class="project" aria-labelledby="fitness-title">
+<h2 id="fitness-title">Fitness Tracker Application</h2>
+<p>Java desktop application with a GUI, JDBC and MySQL for logging workouts and tracking fitness progress.</p>
+<ul class="tags" aria-label="Technologies for Fitness Tracker Application"><li>Java</li><li>Swing GUI</li><li>JDBC</li><li>MySQL</li></ul>
+<p><a class="btn" href="https://github.com/hemasrivenkatachlam-lab/FITNESS-TRACKER-APPLICATION-">View Fitness Tracker Application on GitHub</a></p>
+</article><article class="project" aria-labelledby="library-title">
+<h2 id="library-title">Library Book Usage Analysis</h2>
+<p>Analysis of library book usage data to find which books and categories are borrowed most.</p>
+<ul class="tags" aria-label="Technologies for Library Book Usage Analysis"><li>Data analysis</li></ul>
+<p><a class="btn" href="https://github.com/hemasrivenkatachlam-lab/Library-book-usage-analysis-">View Library Book Usage Analysis on GitHub</a></p>
+</article><article class="project" aria-labelledby="contacts-title">
+<h2 id="contacts-title">Digital Contact Directory</h2>
+<p>Digital directory for storing, searching and managing contact details in one place.</p>
+<ul class="tags" aria-label="Technologies for Digital Contact Directory"><li>Academic project</li></ul>
+<p><a class="btn" href="https://github.com/hemasrivenkatachlam-lab/Digital-contact-directory-">View Digital Contact Directory on GitHub</a></p>
+</article></div>
+</div>
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<nav aria-label="Footer navigation"><ul>
+<li><a href="https://github.com/hemasrivenkatachlam-lab">GitHub profile</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul></nav>
+<p><small>&copy; 2026 Hemasri V. Built with semantic HTML5 and WCAG 2.1 AA in mind.</small></p>
+</div>
+</footer>
+
+</body>
+</html>
